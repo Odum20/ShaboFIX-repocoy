@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "ShaboFIX",
+  "sourceRepoId": "1363241196",
+  "sourceRepoFullName": "Odum20/ShaboFIX",
+  "boundaryCounts": {
+    "sourceFilesProtected": 177,
+    "includedFilesCount": 6,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 177,
+  "publicRepoName": "ShaboFIX-repocoy",
+  "publicRepoFullName": "Odum20/ShaboFIX-repocoy",
+  "publishedAt": "2026-12-04",
+  "headline": "ShaboFIX",
+  "description": "🚨Instant roadside breakdown and emergency household repair dispatch platform powered by AI diagnostic triage, live GPS radar proximity mapping, and verified artisan networks.",
+  "summary": "🚨Instant roadside breakdown and emergency household repair dispatch platform powered by AI diagnostic triage, live GPS radar proximity mapping, and verified artisan networks.",
+  "license": "All-Rights-Reserved",
+  "primaryLanguage": "TypeScript",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    "public/pwa-512x512.png",
+    "public/robots.txt",
+    "temp.txt",
+    ".repocoy/manifest.json"
+  ],
+  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/ShaboFIX-repocoy/HEAD/public/pwa-512x512.png",
+  "previewImageSource": "app-logo",
+  "previewAssetPath": "public/pwa-512x512.png",
+  "selectedAssetIds": [
+    "asset_1363241196_0_README_md",
+    "asset_1363241196_11_robots_txt",
+    "asset_1363241196_14_temp_txt",
+    "asset_1363241196_8_pwa_512x512_png"
+  ],
+  "assetOverrides": {},
+  "assetReplacements": {},
+  "customFolders": [],
+  "customAssets": [],
+  "quarantineOverrideUnlocked": false,
+  "overriddenAssetIds": []
+}
