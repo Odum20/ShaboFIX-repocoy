@@ -1,0 +1,7 @@
+ 
+Return the response as JSON with:
+- "title" (string)
+- "summary" (string)
+- "recommendations" (array of objects with "category", "item", "estimatedCost", and "reason")
+- "requiredSkillsets" (array of strings, e.g., ["Kitchen Specialist", "Wall Designer", "Cabinet Maker"])
+`;
