@@ -1,0 +1,16 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Disallow: /pro/dashboard
+Disallow: /admin-login
+Disallow: /recruit/success
+
+User-agent: Googlebot-Image
+Allow: /
+Allow: /favicon*
+Allow: /apple-touch-icon.png
+Allow: /pwa-*
+
+# Sitemaps
+Sitemap: https://www.shabofix.com/sitemap.xml
+
