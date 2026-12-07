@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="86" viewBox="0 0 520 86" role="img" aria-label="Verified with Repocoy: 44 commits · 177 files private · Stack: TypeScript · JavaScript · Shell · React · Express +3">
+  <title>Verified with Repocoy — 44 commits · 177 files private · TypeScript · JavaScript · Shell · React · Express +3 (#212ef14c)</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d12"/>
+      <stop offset="100%" stop-color="#131924"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="slate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="518.5" height="84.5" rx="11" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="16" y1="1.5" x2="504" y2="1.5" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(15, 22) scale(0.49)">
+    <path d="M 44 4 L 78 23.5 L 78 62.5 L 44 82 L 10 62.5 L 10 23.5 Z" fill="url(#slate)" stroke="rgba(34,211,238,0.35)" stroke-width="1.5"/>
+    <path d="M 44 12 L 72 28 L 72 58 L 44 74 L 16 58 L 16 28 Z" fill="url(#cyan)" opacity="0.95"/>
+    <path d="M 35 32 L 23 43 L 35 54" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 53 32 L 65 43 L 53 54" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="44" cy="43" r="4.6" fill="#ffffff"/>
+  </g>
+  <text x="68" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="-0.3">
+    <tspan fill="#94a3b8" font-weight="600" font-size="11.5">VERIFIED WITH </tspan>
+    <tspan fill="#ffffff">Repo</tspan><tspan fill="#22d3ee">coy</tspan>
+  </text>
+  <text x="68" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#e2e8f0">44 commits · 177 files private</text>
+  <text x="68" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#67e8f9">Stack: TypeScript · JavaScript · Shell · React · Express +3</text>
+  <g transform="translate(414, 15)">
+    <rect x="0" y="0" width="90" height="26" rx="6" fill="#083344" fill-opacity="0.7" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="45" y="16.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#67e8f9">#212ef14c</text>
+  </g>
+</svg>

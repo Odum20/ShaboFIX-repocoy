@@ -1,5 +1,7 @@
 # ShaboFIX
 
+[![Verified by Repocoy](./.repocoy/verified-badge.svg)](https://ais-dev-6gqszprohlt5udbiuqmxqm-40281750255.europe-west1.run.app/verify/Odum20/ShaboFIX-repocoy)
+
 ## Project Overview
 
 🚨Instant roadside breakdown and emergency household repair dispatch platform powered by AI diagnostic triage, live GPS radar proximity mapping, and verified artisan networks.

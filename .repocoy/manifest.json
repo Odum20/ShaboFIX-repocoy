@@ -6,13 +6,13 @@
   "sourceRepoFullName": "Odum20/ShaboFIX",
   "boundaryCounts": {
     "sourceFilesProtected": 177,
-    "includedFilesCount": 6,
+    "includedFilesCount": 7,
     "failedFilesCount": 0
   },
   "excludedSourceFilesCount": 177,
   "publicRepoName": "ShaboFIX-repocoy",
   "publicRepoFullName": "Odum20/ShaboFIX-repocoy",
-  "publishedAt": "2026-12-04",
+  "publishedAt": "2026-12-07",
   "headline": "ShaboFIX",
   "description": "🚨Instant roadside breakdown and emergency household repair dispatch platform powered by AI diagnostic triage, live GPS radar proximity mapping, and verified artisan networks.",
   "summary": "🚨Instant roadside breakdown and emergency household repair dispatch platform powered by AI diagnostic triage, live GPS radar proximity mapping, and verified artisan networks.",
@@ -24,11 +24,13 @@
     "public/pwa-512x512.png",
     "public/robots.txt",
     "temp.txt",
+    ".repocoy/showcase-preview.ico",
     ".repocoy/manifest.json"
   ],
-  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/ShaboFIX-repocoy/HEAD/public/pwa-512x512.png",
+  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/ShaboFIX-repocoy/HEAD/.repocoy/showcase-preview.ico",
   "previewImageSource": "app-logo",
-  "previewAssetPath": "public/pwa-512x512.png",
+  "previewAssetPath": "public/favicon.ico",
+  "liveDemoUrl": "https://www.shabofix.com",
   "selectedAssetIds": [
     "asset_1363241196_0_README_md",
     "asset_1363241196_11_robots_txt",
@@ -40,5 +42,33 @@
   "customFolders": [],
   "customAssets": [],
   "quarantineOverrideUnlocked": false,
-  "overriddenAssetIds": []
+  "overriddenAssetIds": [],
+  "proofOfWork": {
+    "enabled": true,
+    "algorithm": "HMAC-SHA256",
+    "fingerprint": "212ef14cd8ae",
+    "signature": "212ef14cd8ae8a2445244112df38976d37ed72e3354a931e4f8cf20a721dc9f6",
+    "verifyPath": "/verify/Odum20/ShaboFIX-repocoy",
+    "stats": {
+      "version": "1.0",
+      "sourceRepoFullName": "Odum20/ShaboFIX",
+      "publicRepoFullName": "Odum20/ShaboFIX-repocoy",
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Shell",
+        "React",
+        "Express",
+        "Gemini API",
+        "Tailwind CSS",
+        "Firebase"
+      ],
+      "commitCount": 44,
+      "lockedSourceFilesCount": 177,
+      "includedFilesCount": 5,
+      "includedFilesSha256": "38be37ae6dd7614f29578840c4aa6115109680b0dfeddadc46ee932979dca377",
+      "issuedAt": "2026-12-07T10:31:58.739Z"
+    }
+  }
 }
