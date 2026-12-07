@@ -6,7 +6,7 @@
   "sourceRepoFullName": "Odum20/ShaboFIX",
   "boundaryCounts": {
     "sourceFilesProtected": 177,
-    "includedFilesCount": 6,
+    "includedFilesCount": 7,
     "failedFilesCount": 0
   },
   "excludedSourceFilesCount": 177,
@@ -24,11 +24,12 @@
     "public/pwa-512x512.png",
     "public/robots.txt",
     "temp.txt",
+    ".repocoy/showcase-preview.ico",
     ".repocoy/manifest.json"
   ],
-  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/ShaboFIX-repocoy/HEAD/public/pwa-512x512.png",
+  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/ShaboFIX-repocoy/HEAD/.repocoy/showcase-preview.ico",
   "previewImageSource": "app-logo",
-  "previewAssetPath": "public/pwa-512x512.png",
+  "previewAssetPath": "public/favicon.ico",
   "liveDemoUrl": "https://www.shabofix.com",
   "selectedAssetIds": [
     "asset_1363241196_0_README_md",
@@ -45,8 +46,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "67e324a55e6b",
-    "signature": "67e324a55e6befc2fb8f1d707182721ca9762d210096770acf5003894b26e3a0",
+    "fingerprint": "c431ad05450a",
+    "signature": "c431ad05450ac62a80ac18362be25e564b2551145715d4fedeb3181d80f77906",
     "verifyPath": "/verify/Odum20/ShaboFIX-repocoy",
     "stats": {
       "version": "1.0",
@@ -67,7 +68,7 @@
       "lockedSourceFilesCount": 177,
       "includedFilesCount": 5,
       "includedFilesSha256": "38be37ae6dd7614f29578840c4aa6115109680b0dfeddadc46ee932979dca377",
-      "issuedAt": "2026-12-07T10:40:33.124Z"
+      "issuedAt": "2026-12-07T10:51:29.418Z"
     }
   }
 }
