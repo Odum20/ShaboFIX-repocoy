@@ -5,9 +5,8 @@
   "sourceRepoId": "1363241196",
   "sourceRepoFullName": "Odum20/ShaboFIX",
   "boundaryCounts": {
-    "sourceFilesProtected": 177,
-    "includedFilesCount": 7,
-    "failedFilesCount": 0
+    "includedFilesCount": 6,
+    "sourceFilesProtected": 177
   },
   "excludedSourceFilesCount": 177,
   "publicRepoName": "ShaboFIX-repocoy",
@@ -19,12 +18,11 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "README.md",
     "LICENSE",
+    "README.md",
     "public/pwa-512x512.png",
     "public/robots.txt",
     "temp.txt",
-    ".repocoy/showcase-preview.ico",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/ShaboFIX-repocoy/HEAD/.repocoy/showcase-preview.ico",
@@ -46,29 +44,41 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "c431ad05450a",
-    "signature": "c431ad05450ac62a80ac18362be25e564b2551145715d4fedeb3181d80f77906",
+    "fingerprint": "bc6416331190",
+    "signature": "bc64163311908db797ad7a9c3b00f4d1609b8c7d7e920296d8cbb7a19d877f4f",
     "verifyPath": "/verify/Odum20/ShaboFIX-repocoy",
+    "display": {
+      "showBrand": true,
+      "showCommitStats": true,
+      "showStack": true
+    },
     "stats": {
       "version": "1.0",
       "sourceRepoFullName": "Odum20/ShaboFIX",
       "publicRepoFullName": "Odum20/ShaboFIX-repocoy",
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": "React",
       "languages": [
-        "TypeScript",
-        "JavaScript",
-        "Shell",
         "React",
-        "Express",
         "Gemini API",
+        "TypeScript",
+        "Express",
         "Tailwind CSS",
-        "Firebase"
+        "Python",
+        "Firebase",
+        "Bun"
       ],
       "commitCount": 44,
       "lockedSourceFilesCount": 177,
       "includedFilesCount": 5,
       "includedFilesSha256": "38be37ae6dd7614f29578840c4aa6115109680b0dfeddadc46ee932979dca377",
-      "issuedAt": "2026-12-07T10:51:29.418Z"
+      "issuedAt": "2026-12-10T07:02:24.143Z"
     }
+  },
+  "schemaVersion": "1.0",
+  "lastSyncedAt": "Just now",
+  "proofOfWorkDisplay": {
+    "showBrand": true,
+    "showCommitStats": true,
+    "showStack": true
   }
 }
